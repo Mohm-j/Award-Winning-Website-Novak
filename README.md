@@ -1,36 +1,77 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Animated Portfolio Website
 
-## Getting Started
+A modern, high-performance digital agency portfolio website built with Next.js and React. Features smooth animations, responsive design, and showcases your digital presence work through an engaging, interactive experience.
 
-First, run the development server:
+## Live Demo
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+[View the Live Website](https://Award-Winning-Website-Novak.vercel.app/)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Screenshot
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+![website preview](public/Screenshot.png)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Github
 
-## Learn More
+- Name: Mohmj
+- GitHub: https://github.com/Mohm-j
 
-To learn more about Next.js, take a look at the following resources:
+## 🎨 Features
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Smooth Animations** - GSAP-powered animations and transitions for a polished user experience
+- **Smooth Scrolling** - Lenis integration for buttery-smooth scroll animations
+- **Responsive Design** - Mobile-first approach with Tailwind CSS
+- **Modern UI Components** - Built with React and optimized for performance
+- **Project Showcase** - Display your portfolio projects (NOVA, CREST, ATLAS, LYRA)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🚀 Tech Stack
 
-## Deploy on Vercel
+- **Framework**: [Next.js 16](https://nextjs.org/) - React framework for production
+- **UI Library**: [React 19](https://react.dev/) - JavaScript library for building user interfaces
+- **Styling**: [Tailwind CSS 4](https://tailwindcss.com/) - Utility-first CSS framework
+- **Animations**: [GSAP](https://gsap.com/) - Professional-grade animation library
+  - [@gsap/react](https://www.npmjs.com/package/@gsap/react) - React wrapper for GSAP
+- **Smooth Scroll**: [Lenis](https://lenis.dev/) - Smooth scroll library
+- **Components**: [Lucide React](https://lucide.dev/) - Beautiful icon library
+- **Marquee**: [React Fast Marquee](https://www.react-fast-marquee.com/) - Scrolling marquee component
+- **Code Quality**: ESLint, Prettier
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🛠️ Getting Started
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Prerequisites
+
+- Node.js 18+ (recommended: 20 or later)
+- npm or yarn
+
+### Installation
+
+1. **Clone or download the project**
+
+   ```bash
+   cd animated-website
+   ```
+
+2. **Install dependencies**
+
+   ```bash
+   npm install
+   ```
+
+3. **Run development server**
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## 📝 Available Scripts
+
+- `npm run dev` - Start development server with hot reload
+- `npm run build` - Build for production
+- `npm start` - Start production server
+- `npm run lint` - Run ESLint to check code quality
+
+## 🎨 Customization
+
+- **Update portfolio data**: Edit [data/data.js](data/data.js) to modify projects, works, and process items
+- **Modify styling**: Use Tailwind CSS classes or update [globals.css](app/globals.css)
+- **Customize fonts**: Manage Clash Display fonts in [layout.js](app/layout.js)
+- **Images**: Replace placeholder images in `public/images/` with your own
