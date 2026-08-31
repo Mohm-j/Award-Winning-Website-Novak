@@ -37,12 +37,12 @@ const Header = () => {
           <ul className="flex flex-col sm:flex-row sm:items-center sm:gap-5">
             {navItems.map((i) => (
               <li key={i.id}>
-                <Link
-                  href={i.href}
+                <a
+                  href="#"
                   className="font-medium uppercase transition-opacity hover:opacity-65"
                 >
                   {i.label}
-                </Link>
+                </a>
               </li>
             ))}
           </ul>
